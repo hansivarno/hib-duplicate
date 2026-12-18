@@ -6,7 +6,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: HIB Duplicate 1.0.1\n"
+"Project-Id-Version: HIB Duplicate 1.0.2\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-15 00:00+0000\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
@@ -24,7 +24,7 @@ msgstr ""
 msgid "%d drafts created."
 msgstr "%d utkast opprettet."
 
-#: panel.php:59
+#: panel.php:61 sharing.php:76
 msgid "Access denied."
 msgstr "Ingen tilgang."
 
@@ -44,7 +44,7 @@ msgstr "Massehandlinger går alltid tilbake til oversikten."
 msgid "Categories, tags and public taxonomies"
 msgstr "Kategorier, stikkord og offentlige taksonomier"
 
-#: hib-duplicate.php:202 panel.php:153
+#: hib-duplicate.php:202 panel.php:155
 msgid "Choose image"
 msgstr "Velg bilde"
 
@@ -60,7 +60,7 @@ msgstr ""
 msgid "Copy of"
 msgstr "Kopi av"
 
-#: panel.php:198
+#: panel.php:200
 msgid "Dark mode"
 msgstr "Mørk modus"
 
@@ -84,7 +84,7 @@ msgstr "Dupliser som utkast"
 msgid "Editorial content"
 msgstr "Redaksjonelt innhold"
 
-#: panel.php:211
+#: panel.php:213
 msgid "Erase settings when this plugin is deleted"
 msgstr "Fjern innstillingene når utvidelsen slettes"
 
@@ -92,13 +92,23 @@ msgstr "Fjern innstillingene når utvidelsen slettes"
 msgid "Excerpt"
 msgstr "Utdrag"
 
-#: panel.php:218
+#: sharing.php:173
+msgid "I am authorized and agree to share this domain for this plugin."
+msgstr ""
+"Jeg har fullmakt og samtykker til å dele dette domenet for denne "
+"utvidelsen."
+
+#: panel.php:220
 msgid "Live preview"
 msgstr "Forhåndsvisning"
 
 #: product.php:446
 msgid "New draft"
 msgstr "Nytt utkast"
+
+#: sharing.php:145
+msgid "Nothing was sent. Check the domain and your consent."
+msgstr "Ingenting ble sendt. Kontroller domenet og samtykket."
 
 #: product.php:422
 msgid "One draft created."
@@ -112,7 +122,7 @@ msgstr "Åpne det nye utkastet etter duplisering"
 msgid "Original"
 msgstr "Original"
 
-#: panel.php:190
+#: panel.php:192
 msgid "Original settings restored."
 msgstr "Standardinnstillingene er gjenopprettet."
 
@@ -120,7 +130,7 @@ msgstr "Standardinnstillingene er gjenopprettet."
 msgid "Page template"
 msgstr "Sidemal"
 
-#: panel.php:208
+#: panel.php:210
 msgid "Plugin preferences"
 msgstr "Valg for utvidelsen"
 
@@ -128,9 +138,13 @@ msgstr "Valg for utvidelsen"
 msgid "Prefix"
 msgstr "Prefiks"
 
-#: panel.php:39
+#: panel.php:41
 msgid "Preview unavailable. Check your values and try again."
 msgstr "Forhåndsvisning er utilgjengelig. Sjekk verdiene og prøv igjen."
+
+#: sharing.php:177
+msgid "Privacy policy"
+msgstr "Personvernerklæring"
 
 #: product.php:92
 msgid "Public editorial fields"
@@ -140,19 +154,23 @@ msgstr "Offentlige redaksjonelle felt"
 msgid "Reload the list and try again."
 msgstr "Last inn oversikten på nytt og prøv igjen."
 
+#: sharing.php:149
+msgid "Removal could not be confirmed. Please try again."
+msgstr "Sletting kunne ikke bekreftes. Prøv igjen."
+
 #: hib-duplicate.php:202
 msgid "Remove"
 msgstr "Fjern"
 
-#: panel.php:225
+#: panel.php:227
 msgid "Restore defaults"
 msgstr "Gjenopprett standardvalg"
 
-#: panel.php:40
+#: panel.php:42
 msgid "Restore the original settings?"
 msgstr "Gjenopprette de opprinnelige innstillingene?"
 
-#: panel.php:224
+#: panel.php:226
 msgid "Save changes"
 msgstr "Lagre endringer"
 
@@ -164,22 +182,74 @@ msgstr ""
 "Skill feltnavn med komma, for eksempel undertittel, ingress. Bruk bare "
 "offentlig tekst. Interne og sensitive nøkler utelates."
 
-#: panel.php:179
+#: panel.php:181
 msgid "Settings"
 msgstr "Innstillinger"
 
-#: panel.php:190
+#: panel.php:192
 msgid "Settings saved."
 msgstr "Innstillingene er lagret."
+
+#: sharing.php:174
+msgid "Share once"
+msgstr "Del én gang"
+
+#: sharing.php:154
+msgid "Share your website with HIB Tools (optional)"
+msgstr "Del nettstedet ditt med HIB Tools (valgfritt)"
+
+#: sharing.php:167
+msgid "Shared once. No ongoing tracking. Expires on"
+msgstr "Delt én gang. Ingen løpende sporing. Utløper"
+
+#: sharing.php:148
+msgid "Sharing could not be confirmed."
+msgstr "Delingen kunne ikke bekreftes."
+
+#: sharing.php:157
+msgid "Sharing requires a public domain name."
+msgstr "Deling krever et offentlig domenenavn."
+
+#: sharing.php:146
+msgid "Sharing stopped. Your submission has been removed."
+msgstr "Delingen er stoppet. Innsendingen er slettet."
+
+#: sharing.php:171
+msgid ""
+"Show the developer where this plugin is used. Send the domain above, "
+"plugin ID and a random removal key once to plugins.hansivar.no. Only HIB "
+"administrators can see the submission. No publication or visitor "
+"tracking."
+msgstr ""
+"Vis utvikleren hvor utvidelsen brukes. Domenet over, utvidelsens ID og en"
+" tilfeldig slettenøkkel sendes én gang til plugins.hansivar.no. Bare HIB-"
+"administratorer kan se delingen. Ingen publisering eller sporing av "
+"besøkende."
 
 #: product.php:427
 #, python-format
 msgid "Skipped %d."
 msgstr "Hoppet over %d."
 
+#: sharing.php:165
+msgid ""
+"Status unknown. Use the removal button to cancel any submission before "
+"trying again."
+msgstr ""
+"Ukjent status. Bruk sletteknappen for å fjerne en eventuell innsending "
+"før du prøver igjen."
+
 #: product.php:62
 msgid "Suffix"
 msgstr "Suffiks"
+
+#: sharing.php:172
+msgid ""
+"The submission expires after 90 days. You can delete it here sooner. "
+"Uninstalling does not withdraw it. All features work without sharing."
+msgstr ""
+"Delingen utløper etter 90 dager. Du kan slette den her før det. "
+"Avinstallasjon trekker ikke delingen tilbake. Alt fungerer uten deling."
 
 #: product.php:346
 msgid "This item cannot be duplicated."
@@ -195,7 +265,7 @@ msgstr ""
 msgid "Use the same featured image"
 msgstr "Bruk samme fremhevede bilde"
 
-#: panel.php:196
+#: panel.php:198
 msgid "User guide"
 msgstr "Brukerveiledning"
 
@@ -206,4 +276,12 @@ msgstr "Bruker sist lagrede versjon."
 #: product.php:39
 msgid "What to bring along"
 msgstr "Dette skal bli med"
+
+#: sharing.php:169
+msgid "Withdraw and delete submission"
+msgstr "Trekk tilbake og slett delingen"
+
+#: sharing.php:147
+msgid "Your website was shared privately with HIB Tools."
+msgstr "Nettstedet er delt privat med HIB Tools."
 

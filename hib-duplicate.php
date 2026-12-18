@@ -3,7 +3,7 @@
  * Plugin Name: HIB Duplicate
  * Plugin URI: https://www.hansivar.no/hib-duplicate.html
  * Description: Duplicate pages and posts as drafts. Copy a layout, edit the new draft, or create several drafts from the list screen.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: Hans Ivar Bendiksen
  * Author URI: https://www.hansivar.no/
  * License: GPL-2.0-or-later
@@ -22,7 +22,7 @@ defined( 'ABSPATH' ) || exit;
 
 const SLUG        = 'hib-duplicate';
 const TITLE       = 'HIB Duplicate';
-const VERSION     = '1.0.1';
+const VERSION     = '1.0.2';
 const DIR         = __DIR__ . '/';
 const OPTION      = 'hib_duplicate_options';
 const BLOCK       = '';

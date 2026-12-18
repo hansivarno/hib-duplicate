@@ -6,7 +6,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: HIB Duplicate 1.0.1\n"
+"Project-Id-Version: HIB Duplicate 1.0.2\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-15 00:00+0000\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
@@ -22,7 +22,7 @@ msgstr ""
 msgid "%d drafts created."
 msgstr ""
 
-#: panel.php:59
+#: panel.php:61 sharing.php:76
 msgid "Access denied."
 msgstr ""
 
@@ -42,7 +42,7 @@ msgstr ""
 msgid "Categories, tags and public taxonomies"
 msgstr ""
 
-#: hib-duplicate.php:202 panel.php:153
+#: hib-duplicate.php:202 panel.php:155
 msgid "Choose image"
 msgstr ""
 
@@ -56,7 +56,7 @@ msgstr ""
 msgid "Copy of"
 msgstr ""
 
-#: panel.php:198
+#: panel.php:200
 msgid "Dark mode"
 msgstr ""
 
@@ -80,7 +80,7 @@ msgstr ""
 msgid "Editorial content"
 msgstr ""
 
-#: panel.php:211
+#: panel.php:213
 msgid "Erase settings when this plugin is deleted"
 msgstr ""
 
@@ -88,12 +88,20 @@ msgstr ""
 msgid "Excerpt"
 msgstr ""
 
-#: panel.php:218
+#: sharing.php:173
+msgid "I am authorized and agree to share this domain for this plugin."
+msgstr ""
+
+#: panel.php:220
 msgid "Live preview"
 msgstr ""
 
 #: product.php:446
 msgid "New draft"
+msgstr ""
+
+#: sharing.php:145
+msgid "Nothing was sent. Check the domain and your consent."
 msgstr ""
 
 #: product.php:422
@@ -108,7 +116,7 @@ msgstr ""
 msgid "Original"
 msgstr ""
 
-#: panel.php:190
+#: panel.php:192
 msgid "Original settings restored."
 msgstr ""
 
@@ -116,7 +124,7 @@ msgstr ""
 msgid "Page template"
 msgstr ""
 
-#: panel.php:208
+#: panel.php:210
 msgid "Plugin preferences"
 msgstr ""
 
@@ -124,8 +132,12 @@ msgstr ""
 msgid "Prefix"
 msgstr ""
 
-#: panel.php:39
+#: panel.php:41
 msgid "Preview unavailable. Check your values and try again."
+msgstr ""
+
+#: sharing.php:177
+msgid "Privacy policy"
 msgstr ""
 
 #: product.php:92
@@ -136,19 +148,23 @@ msgstr ""
 msgid "Reload the list and try again."
 msgstr ""
 
+#: sharing.php:149
+msgid "Removal could not be confirmed. Please try again."
+msgstr ""
+
 #: hib-duplicate.php:202
 msgid "Remove"
 msgstr ""
 
-#: panel.php:225
+#: panel.php:227
 msgid "Restore defaults"
 msgstr ""
 
-#: panel.php:40
+#: panel.php:42
 msgid "Restore the original settings?"
 msgstr ""
 
-#: panel.php:224
+#: panel.php:226
 msgid "Save changes"
 msgstr ""
 
@@ -158,12 +174,44 @@ msgid ""
 " public text. Internal and sensitive keys are skipped."
 msgstr ""
 
-#: panel.php:179
+#: panel.php:181
 msgid "Settings"
 msgstr ""
 
-#: panel.php:190
+#: panel.php:192
 msgid "Settings saved."
+msgstr ""
+
+#: sharing.php:174
+msgid "Share once"
+msgstr ""
+
+#: sharing.php:154
+msgid "Share your website with HIB Tools (optional)"
+msgstr ""
+
+#: sharing.php:167
+msgid "Shared once. No ongoing tracking. Expires on"
+msgstr ""
+
+#: sharing.php:148
+msgid "Sharing could not be confirmed."
+msgstr ""
+
+#: sharing.php:157
+msgid "Sharing requires a public domain name."
+msgstr ""
+
+#: sharing.php:146
+msgid "Sharing stopped. Your submission has been removed."
+msgstr ""
+
+#: sharing.php:171
+msgid ""
+"Show the developer where this plugin is used. Send the domain above, "
+"plugin ID and a random removal key once to plugins.hansivar.no. Only HIB "
+"administrators can see the submission. No publication or visitor "
+"tracking."
 msgstr ""
 
 #: product.php:427
@@ -171,8 +219,20 @@ msgstr ""
 msgid "Skipped %d."
 msgstr ""
 
+#: sharing.php:165
+msgid ""
+"Status unknown. Use the removal button to cancel any submission before "
+"trying again."
+msgstr ""
+
 #: product.php:62
 msgid "Suffix"
+msgstr ""
+
+#: sharing.php:172
+msgid ""
+"The submission expires after 90 days. You can delete it here sooner. "
+"Uninstalling does not withdraw it. All features work without sharing."
 msgstr ""
 
 #: product.php:346
@@ -187,7 +247,7 @@ msgstr ""
 msgid "Use the same featured image"
 msgstr ""
 
-#: panel.php:196
+#: panel.php:198
 msgid "User guide"
 msgstr ""
 
@@ -197,5 +257,13 @@ msgstr ""
 
 #: product.php:39
 msgid "What to bring along"
+msgstr ""
+
+#: sharing.php:169
+msgid "Withdraw and delete submission"
+msgstr ""
+
+#: sharing.php:147
+msgid "Your website was shared privately with HIB Tools."
 msgstr ""
 
